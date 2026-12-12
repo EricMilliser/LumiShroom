@@ -6,3 +6,5 @@
 ## Summary:
 This repository contains my work with adafruit embedded systems in assistance with a peer in design. The code provided was collaborated between an electrical engineer, the designer and myself. Features included changing of modes via button press, optimization of color and data usage of a small chip.
 
+## Source Project:
+https://darcyboyce.wixsite.com/design/lumishroom
